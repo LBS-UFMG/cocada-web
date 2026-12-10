@@ -10,7 +10,7 @@
         <div class="col">
 
             <h1>Exporting</h1>
-            <p>If the download does not start automatically, click here to <a id="pse" href='
+            <p>If the download does not start automatically, click here to <a id="pse" download href='
             <?php if (strlen($id) == 6) {
                 echo base_url("/data/projects/$id/contacts.pse");
             } else {
